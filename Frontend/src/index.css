@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+.content-section {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+html {
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root,
+html[data-theme="light"] {
+  --bg-color: #f1f5f9;
+  --surface: #ffffff;
+  --text-color: #0f172a;
+  --text-muted: #64748b;
+  --sidebar-bg: #eaf4f5;
+  --dark-red: #b91c1c;
+  --redish-color: #e83737;
+  --hover-color: #e2e8f0;
+  --sidebar-text: #334155;
+  --dark-blue: #2e587d;
+  --grey-color: #64748b;
+  --toggle-bg: #e2e8f0;
+  --active-color: #dbeafe;
+  --toggle-active: #7152f3;
+  --blue-color: #2563eb;
+  --header-text-color: #0f172a;
+  --border-color: #e2e8f0;
+  --form-switch: #34c759;
+  --red-color: #ef4444;
+  --back-color: #f8fafc;
+  --side-navbar-color: #ffffff;
+  --icon-btn-bg: #e5e7eb;
+  --icon-btn-hover: #d1d5db;
+  --dropdown-bg: #ffffff;
+  --dropdown-hover: #f1f5f9;
+  --login-accent-bg: rgba(113, 82, 243, 0.08);
+}
+
+html[data-theme="dark"] {
+  --bg-color: #0f172a;
+  --surface: #1e293b;
+  --text-color: #f1f5f9;
+  --text-muted: #94a3b8;
+  --sidebar-bg: #1e293b;
+  --hover-color: #334155;
+  --active-color: #334155;
+  --sidebar-text: #e2e8f0;
+  --dark-blue: #7dd3fc;
+  --grey-color: #94a3b8;
+  --toggle-bg: #334155;
+  --toggle-active: #a78bfa;
+  --header-text-color: #f8fafc;
+  --border-color: #334155;
+  --back-color: #111827;
+  --side-navbar-color: #1e293b;
+  --redish-color: #f87171;
+  --red-color: #f87171;
+  --icon-btn-bg: #334155;
+  --icon-btn-hover: #475569;
+  --dropdown-bg: #1e293b;
+  --dropdown-hover: #334155;
+  --login-accent-bg: rgba(167, 139, 250, 0.12);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  min-height: 100vh;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .content-section {
+    margin-left: 100px;
+  }
+}
